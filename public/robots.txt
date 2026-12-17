@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://agat-dental-chernivtsi.bouncysky516.chatgpt.site/sitemap.xml
